@@ -5,9 +5,9 @@ Information about your account.
 
 <table width="100%">
 <tr>
-<th>Field</th>
-<th>Example</th>
-<th>Notes</th>
+<th width="30%">Field</th>
+<th width="30%">Example</th>
+<th width="40%">Notes</th>
 </tr><tr>
 <td>Full name</td>
 <td>{{ account.full_name }}</td>
@@ -72,9 +72,9 @@ Information about the document.
 
 <table width="100%">
 <tr>
-<th>Field</th>
-<th>Example</th>
-<th>Notes</th>
+<th width="30%">Field</th>
+<th width="30%">Example</th>
+<th width="40%">Notes</th>
 </tr><tr>
 <td>Number</td>
 <td>{{ document.number }}</td>
@@ -82,7 +82,7 @@ Information about the document.
 </tr><tr>
 <td>Issue date</td>
 <td>{{ document.issue_date }}</td>
-<td></td>
+<td>For dates, you can use filters like "date: "%d/%m/%Y". <a href="http://liquid.rubyforge.org/classes/Liquid/StandardFilters.html#M000012" target="_blank">Read more here</a>.</td>
 </tr><tr>
 <td><abbr title="Purchase order">PO</abbr> number</td>
 <td>{{ document.po_number }}</td>
@@ -90,11 +90,11 @@ Information about the document.
 </tr><tr>
 <td>Subtotal</td>
 <td>{{ document.subtotal }}</td>
-<td></td>
+<td>Output format: 235.40 USD</td>
 </tr><tr>
 <td>Discount</td>
 <td>{{ document.discount }}</td>
-<td></td>
+<td>Output format: 235.40 USD</td>
 </tr><tr>
 <td>Taxes</td>
 <td>{{ document.taxes }}</td>
@@ -102,11 +102,11 @@ Information about the document.
 </tr><tr>
 <td>Total</td>
 <td>{{ document.total }}</td>
-<td></td>
+<td>Output format: 235.40 USD</td>
 </tr><tr>
 <td>Exchange</td>
 <td>{{ document.exchange }}</td>
-<td></td>
+<td>Output format: 235.40 USD</td>
 </tr><tr>
 <td>Payment details</td>
 <td>{{ document.payment_details }}</td>
@@ -114,7 +114,7 @@ Information about the document.
 </tr><tr>
 <td>Due date</td>
 <td>{{ document.due_date }}</td>
-<td></td>
+<td>For dates, you can use filters like "date: "%d/%m/%Y". <a href="http://liquid.rubyforge.org/classes/Liquid/StandardFilters.html#M000012" target="_blank">Read more here</a>.</td>
 </tr><tr>
 <td>Notes</td>
 <td>{{ document.notes }}</td>
@@ -129,15 +129,38 @@ Information about the document.
 <td></td>
 </tr>
 </table>
-
-## Document item
-Information about the item within the document
+The document model also has collections. Collections consist of several objects which you can traverse with, for example, a for loop:
+```html
+{% for item in document.items %}
+  Your logic here.
+{% end %}
+```
+Document collections are:
 
 <table width="100%">
 <tr>
-<th>Field</th>
-<th>Example</th>
-<th>Notes</th>
+<th width="30%">Field</th>
+<th width="30%">Example</th>
+<th width="40%">Notes</th>
+</tr><tr>
+<td>Items</td>
+<td>{{ document.items}}</td>
+<td>Refer to Document Item reference.</td>
+</tr><tr>
+<td>Taxes</td>
+<td>{{ document.taxes }}</td>
+<td>Refer to Document Tax reference.</td>
+</tr>
+</table>
+
+## Document item
+Information about a item within the document
+
+<table width="100%">
+<tr>
+<th width="30%">Field</th>
+<th width="30%">Example</th>
+<th width="40%">Notes</th>
 </tr><tr>
 <td>Description</td>
 <td>{{ document_item.description }}</td>
@@ -145,7 +168,7 @@ Information about the item within the document
 </tr><tr>
 <td>Unit price</td>
 <td>{{ document_item.unit_price }}</td>
-<td></td>
+<td>Output format: 235.40 USD</td>
 </tr><tr>
 <td>Quantity</td>
 <td>{{ document_item.quantity }}</td>
@@ -157,18 +180,18 @@ Information about the item within the document
 </tr><tr>
 <td>Subtotal</td>
 <td>{{ document_item.subtotal }}</td>
-<td></td>
+<td>Output format: 235.40 USD</td>
 </tr>
 </table>
 
 ## Document tax
-Information about the tax within the document
+Information about a tax within the document
 
 <table width="100%">
 <tr>
-<th>Field</th>
-<th>Example</th>
-<th>Notes</th>
+<th width="30%">Field</th>
+<th width="30%">Example</th>
+<th width="40%">Notes</th>
 </tr><tr>
 <td>Label</td>
 <td>{{ document_tax.label }}</td>
@@ -176,15 +199,15 @@ Information about the tax within the document
 </tr><tr>
 <td>Taxable base</td>
 <td>{{ document_tax.taxable_base }}</td>
-<td></td>
+<td>Output format: 235.40 USD</td>
 </tr><tr>
 <td>Rate</td>
 <td>{{ document_tax.rate }}</td>
-<td></td>
+<td>Output format: 21%</td>
 </tr><tr>
 <td>Amount</td>
 <td>{{ document_tax.amount }}</td>
-<td></td>
+<td>Output format: 235.40 USD</td>
 </tr>
 </table>
 
@@ -193,17 +216,17 @@ Information about the document payment
 
 <table width="100%">
 <tr>
-<th>Field</th>
-<th>Example</th>
-<th>Notes</th>
+<th width="30%">Field</th>
+<th width="30%">Example</th>
+<th width="40%">Notes</th>
 </tr><tr>
 <td>Date</td>
 <td>{{ payment.date }}</td>
-<td></td>
+<td>For dates, you can use filters like "date: "%d/%m/%Y". <a href="http://liquid.rubyforge.org/classes/Liquid/StandardFilters.html#M000012" target="_blank">Read more here</a>.</td>
 </tr><tr>
 <td>Amount</td>
 <td>{{ payment.amount }}</td>
-<td></td>
+<td>Output format: 235.40 USD</td>
 </tr><tr>
 <td>Payment method</td>
 <td>{{ payment.payment_method }}</td>
@@ -216,9 +239,9 @@ Information about the contact, client or provider.
 
 <table width="100%">
 <tr>
-<th>Field</th>
-<th>Example</th>
-<th>Notes</th>
+<th width="30%">Field</th>
+<th width="30%">Example</th>
+<th width="40%">Notes</th>
 </tr><tr>
 <td>First name</td>
 <td>{{ contact.first_name }}</td>
@@ -226,7 +249,7 @@ Information about the contact, client or provider.
 </tr><tr>
 <td>Last name</td>
 <td>{{ contact.last_name }}</td>
-<td></td>
+<td>Only when the contact is a person.</td>
 </tr><tr>
 <td>Full name</td>
 <td>{{ contact.full_name }}</td>
@@ -236,9 +259,9 @@ Information about the contact, client or provider.
 <td>{{ contact.tax_id }}</td>
 <td></td>
 </tr><tr>
-<td>Name of the contact</td>
+<td>Name of the contact person</td>
 <td>{{ contact.contact_name }}</td>
-<td></td>
+<td>Only when the contact is a company.</td>
 </tr><tr>
 <td>First line of the street address</td>
 <td>{{ contact.street_line_1 }}</td>
