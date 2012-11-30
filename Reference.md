@@ -177,11 +177,11 @@ Information about the document.
 </tr><tr>
 <td>Subtotal</td>
 <td>{{ document.subtotal }}</td>
-<td>Output format: 235.40 USD</td>
+<td>Output format: [amount] [currency ISO-code] (e.g. 235.00 USD)</td>
 </tr><tr>
 <td>Discount</td>
 <td>{{ document.discount }}</td>
-<td>Output format: 235.40 USD</td>
+<td>Output format: [amount] [currency ISO-code] (e.g. 235.00 USD)</td>
 </tr><tr>
 <td>Taxes</td>
 <td>{{ document.taxes }}</td>
@@ -189,11 +189,11 @@ Information about the document.
 </tr><tr>
 <td>Total</td>
 <td>{{ document.total }}</td>
-<td>Output format: 235.40 USD</td>
+<td>Output format: [amount] [currency ISO-code] (e.g. 235.00 USD)</td>
 </tr><tr>
 <td>Exchange</td>
 <td>{{ document.exchange }}</td>
-<td>Output format: 235.40 USD</td>
+<td>Output format: [amount] [currency ISO-code] (e.g. 235.00 USD)</td>
 </tr><tr>
 <td>Payment details</td>
 <td>{{ document.payment_details }}</td>
@@ -255,7 +255,7 @@ Information about a item within the document
 </tr><tr>
 <td>Unit price</td>
 <td>{{ document_item.unit_price }}</td>
-<td>Output format: 235.40 USD</td>
+<td>Output format: [amount] [currency ISO-code] (e.g. 235.00 USD)</td>
 </tr><tr>
 <td>Quantity</td>
 <td>{{ document_item.quantity }}</td>
@@ -267,7 +267,7 @@ Information about a item within the document
 </tr><tr>
 <td>Subtotal</td>
 <td>{{ document_item.subtotal }}</td>
-<td>Output format: 235.40 USD</td>
+<td>Output format: [amount] [currency ISO-code] (e.g. 235.00 USD)</td>
 </tr>
 </table>
 
@@ -286,15 +286,15 @@ Information about a tax within the document
 </tr><tr>
 <td>Taxable base</td>
 <td>{{ document_tax.taxable_base }}</td>
-<td>Output format: 235.40 USD</td>
+<td>Output format: [amount] [currency ISO-code] (e.g. 235.00 USD)</td>
 </tr><tr>
 <td>Rate</td>
 <td>{{ document_tax.rate }}</td>
-<td>Output format: 21%</td>
+<td>Output format: [quantity]% (e.g. 21%)</td>
 </tr><tr>
 <td>Amount</td>
 <td>{{ document_tax.amount }}</td>
-<td>Output format: 235.40 USD</td>
+<td>Output format: [amount] [currency ISO-code] (e.g. 235.00 USD)</td>
 </tr>
 </table>
 
@@ -313,7 +313,7 @@ Information about the document payment
 </tr><tr>
 <td>Amount</td>
 <td>{{ payment.amount }}</td>
-<td>Output format: 235.40 USD</td>
+<td>Output format: [amount] [currency ISO-code] (e.g. 235.00 USD)</td>
 </tr><tr>
 <td>Payment method</td>
 <td>{{ payment.payment_method }}</td>
