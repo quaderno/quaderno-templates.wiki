@@ -6,7 +6,7 @@ Labels is the Quaderno-Templates way to output common words such as _Invoice_ or
 <table width="100%">
 <tr>
 <th width="30%">Field</th>
-<th width="30%">Example</th>
+<th width="30%">Code</th>
 <th width="40%">Notes</th>
 </tr><tr>
 <td>Invoice</td>
@@ -93,7 +93,7 @@ Information about your account.
 <table width="100%">
 <tr>
 <th width="30%">Field</th>
-<th width="30%">Example</th>
+<th width="30%">Code</th>
 <th width="40%">Notes</th>
 </tr><tr>
 <td>Full name</td>
@@ -160,7 +160,7 @@ Information about the document.
 <table width="100%">
 <tr>
 <th width="30%">Field</th>
-<th width="30%">Example</th>
+<th width="30%">Code</th>
 <th width="40%">Notes</th>
 </tr><tr>
 <td>Number</td>
@@ -227,7 +227,7 @@ Document collections are:
 <table width="100%">
 <tr>
 <th width="30%">Field</th>
-<th width="30%">Example</th>
+<th width="30%">Code</th>
 <th width="40%">Notes</th>
 </tr><tr>
 <td>Items</td>
@@ -246,7 +246,7 @@ Information about a item within the document
 <table width="100%">
 <tr>
 <th width="30%">Field</th>
-<th width="30%">Example</th>
+<th width="30%">Code</th>
 <th width="40%">Notes</th>
 </tr><tr>
 <td>Description</td>
@@ -277,7 +277,7 @@ Information about a tax within the document
 <table width="100%">
 <tr>
 <th width="30%">Field</th>
-<th width="30%">Example</th>
+<th width="30%">Code</th>
 <th width="40%">Notes</th>
 </tr><tr>
 <td>Label</td>
@@ -304,7 +304,7 @@ Information about the document payment
 <table width="100%">
 <tr>
 <th width="30%">Field</th>
-<th width="30%">Example</th>
+<th width="30%">Code</th>
 <th width="40%">Notes</th>
 </tr><tr>
 <td>Date</td>
@@ -327,7 +327,7 @@ Information about the contact, client or provider.
 <table width="100%">
 <tr>
 <th width="30%">Field</th>
-<th width="30%">Example</th>
+<th width="30%">Code</th>
 <th width="40%">Notes</th>
 </tr><tr>
 <td>First name</td>
