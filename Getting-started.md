@@ -31,9 +31,9 @@ First of all, remember that a template is an HTML file with some special tags em
       </tr>
       <tr>
         <td>
-          <strong>Number:</strong> #00025<br />
-          <strong>Issue date:</strong> 07/12/2012<br/>
-          <strong>PO Number:</strong> 0001
+          <p><strong>Number:</strong> #00025</p>
+          <p><strong>Issue date:</strong> 07/12/2012</p>
+          <p><strong>PO Number:</strong> 0001</p>
         </td>
         <td>&nbsp;</td>
       </tr>
@@ -51,11 +51,11 @@ First of all, remember that a template is an HTML file with some special tags em
             <tfoot>
               <tr>
                 <td colspan="4">
-                  Subtotal: 1345.00 USD<br />
-                  Discount: 10%<br />                  
-                  Tax 1: 18%<br />
-                  Total: 1428.39 USD<br />
-                  Exchange: 1098.26 EUR
+                  <p>Subtotal: 1345.00 USD</p>
+                  <p>Discount: 10%</p>
+                  <p>Tax 1: 18%</p>
+                  <p>Total: 1428.39 USD</p>
+                  <p>Exchange: 1098.26 EUR</p>
                 </td>
               </tr>
             </tfoot>
@@ -84,20 +84,16 @@ First of all, remember that a template is an HTML file with some special tags em
       </tr>
       <tr>
         <td colspan="2">
-          <p>
-            <strong>Due date:</strong> 30/12/2013<br />
-            <strong>Payment details:</strong> Cash<br />
-            <strong>Notes:</strong> Bazinga!
-          </p>
+            <p><strong>Due date:</strong> 30/12/2013</p>
+            <p><strong>Payment details:</strong> Cash</p>
+            <p><strong>Notes:</strong> Bazinga!</p>
         </td>
       </tr>
     </table>
   </div>
   <div id="footer">
     <p>
-      <strong>
-        Geek Physicians, Inc. - Tax ID: 481516
-      </strong> <br />
+      <strong>Geek Physicians, Inc. - Tax ID: 481516</strong><br />
       42 The Answer St., New York, NY 4815 - USA.<br />
       Phone: 4-815-162342 - E-mail: thecakeisalie@geekphys.org
     </p>
@@ -135,9 +131,9 @@ Easy, isn't it? Remember you can always head to the [Quaderno-Templates Referenc
 Let's focus on the main body of our invoice: the invoice itself. We will start with the document information which is above the items list:
 ```html
 <td>
-  <strong>{{labels.number}}: </strong>{{document.number}}<br />
-  <strong>{{labels.issue_date}}: </strong>{{document.issue_date | date: "%d/%m/%Y"}}
-  {% if document.po_number != "" %}<br /><strong>{{labels.po_number}}: </strong>{{document.po_number}}{% endif %}
+  <p><strong>{{labels.number}}: </strong>{{document.number}}</p>
+  <p><strong>{{labels.issue_date}}: </strong>{{document.issue_date | date: "%d/%m/%Y"}}</p>
+  {% if document.po_number != "" %}<p><strong>{{labels.po_number}}: </strong>{{document.po_number}}</p>{% endif %}
 </td>
 ```
 There are a couple of interesting things here:
@@ -159,15 +155,15 @@ Now, it is time to start with the list items. The code in our skeleton is comple
   <tfoot>
     <tr>
       <td colspan="4">
-        {{labels.subtotal}}: {{document.subtotal}}<br />
+        <p>{{labels.subtotal}}: {{document.subtotal}}</p>
         {% if document.discount != 0 %}
-        {{labels.discount}}: {{document.discount}}<br />
+        <p>{{labels.discount}}: {{document.discount}}</p>
         {% endif %}
         {% for tax in document.taxes %}
-          {{tax.label}}: {{tax.amount}}<br />
+        <p>{{tax.label}}: {{tax.amount}}</p>
         {% endfor %}
-        {{labels.total}}: {{document.total}}<br />
-        {% if document.exchange != document.total %}{{labels.exchange}}: {{document.exchange}}{% endif %}
+        <p>{{labels.total}}: {{document.total}}</p>
+        {% if document.exchange != document.total %}<p>{{labels.exchange}}: {{document.exchange}}</p>{% endif %}
       </td>
     </tr>
   </tfoot>
@@ -190,17 +186,15 @@ This is done with a _for_ loop. We use _document.items_, which is a collection o
 Finally, every invoice needs the last counts with stuff such as total, discount or taxes applied:
 ```html
 <td colspan="2">
-  <p>
     {% if document.due_date > 0 %}
-    <strong>{{labels.due_date}}: </strong>{{document.due_date}}<br/>
+    <p><strong>{{labels.due_date}}: </strong>{{document.due_date}}</p>
     {% endif %}
     {% if document.payment_details != "" %}
-    <strong>{{labels.payment_details}}: </strong>{{document.payment_details | textilize}}<br/>
+    <p><strong>{{labels.payment_details}}: </strong>{{document.payment_details | textilize}}</p>
     {% endif %}
     {% if document.notes != "" %}
-    <strong>{{labels.notes}}: </strong>{{document.notes | textilize}}
+    <p><strong>{{labels.notes}}: </strong>{{document.notes | textilize}}</p>
     {% endif %}
-  </p>
 </td>
 ```
 This snippet should not present any difficulty at all. There is only one new thing, which is the _textilize_ filter. This filter takes the input (_document.payment_details_ or _document.notes_) and outputs its content with HTML (if any) processed.
