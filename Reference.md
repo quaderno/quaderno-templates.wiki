@@ -9,6 +9,10 @@ Labels is the Quaderno-Templates way to output common words such as _Invoice_ or
 <th width="30%">Code</th>
 <th width="40%">Notes</th>
 </tr><tr>
+<td>Title</td>
+<td>{{ title }}</td>
+<td>It returns 'invoice' when it's an invoice or 'estimate' when it's an estimate.</td>
+</tr><tr>
 <td>Invoice</td>
 <td>{{ labels.invoice }}</td>
 <td></td>
