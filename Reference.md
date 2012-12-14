@@ -64,7 +64,13 @@ Labels is the Quaderno-Templates way to output common words such as _Invoice_ or
 <td>Due date</td>
 <td>{{ labels.due_date }}</td>
 <td></td>
-</tr><tr>
+</tr>
+<tr>
+<td>Valid until</td>
+<td>{{ labels.valid_until }}</td>
+<td></td>
+</tr>
+<tr>
 <td>Payment details</td>
 <td>{{ labels.payment_details }}</td>
 <td></td>
@@ -198,11 +204,19 @@ Information about the document.
 <td>Payment details</td>
 <td>{{ document.payment_details }}</td>
 <td></td>
-</tr><tr>
+</tr>
+<tr>
 <td>Due date</td>
 <td>{{ document.due_date }}</td>
 <td>For dates, you can use filters like "date: "%d/%m/%Y". <a href="http://liquid.rubyforge.org/classes/Liquid/StandardFilters.html#M000012" target="_blank">Read more here</a>.</td>
-</tr><tr>
+</tr>
+<tr>
+<td>Valid until</td>
+<td>{{ document.valid_until }}</td>
+<td>Only for estimates.
+For dates, you can use filters like "date: "%d/%m/%Y". <a href="http://liquid.rubyforge.org/classes/Liquid/StandardFilters.html#M000012" target="_blank">Read more here</a>.</td>
+</tr>
+<tr>
 <td>Notes</td>
 <td>{{ document.notes }}</td>
 <td></td>
