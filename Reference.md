@@ -134,10 +134,16 @@ Information about your account.
 <td>{{ account.region }}</td>
 <td></td>
 </tr><tr>
-<td>Country</td>
+<td>Country ISO code</td>
 <td>{{ account.country }}</td>
 <td></td>
-</tr><tr>
+</tr>
+<tr>
+<td>Country name</td>
+<td>{{ account.country_name }}</td>
+<td></td>
+</tr>
+<tr>
 <td>Phone 1</td>
 <td>{{ account.phone_1 }}</td>
 <td></td>
@@ -388,10 +394,16 @@ Information about the contact, client or provider.
 <td>{{ contact.region }}</td>
 <td></td>
 </tr><tr>
-<td>Country</td>
+<td>Country ISO code</td>
 <td>{{ contact.country }}</td>
 <td></td>
-</tr><tr>
+</tr>
+<tr>
+<td>Country name</td>
+<td>{{ contact.country_name }}</td>
+<td></td>
+</tr>
+<tr>
 <td>First line of the secondary street address</td>
 <td>{{ contact.secondary_street_line_1 }}</td>
 <td></td>
