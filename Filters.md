@@ -17,9 +17,8 @@ Filters manipulate the output of variables. Filters look like this {{ variablena
 <td>resize</td>
 <td>{{ account.logo_url | resize: '100x100#' }}</td>
 <td>
-Resize the image
+Resize the image. See http://markevans.github.com/dragonfly/file.ImageMagick.html.
 <pre>
-# See http://markevans.github.com/dragonfly/file.ImageMagick.html
 '400x300'            # resize, maintain aspect ratio
 '400x300!'           # force resize, don't maintain aspect ratio
 '400x'               # resize width, maintain aspect ratio
