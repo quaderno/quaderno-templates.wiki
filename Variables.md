@@ -1,4 +1,4 @@
-This is the reference of the Quaderno-Templates engine. Here you will be able to find the variables defined so you can use it within your templates.
+Template variables are pieces of data we can use in your templates.
 
 ## Labels
 Labels is the Quaderno-Templates way to output common words such as _Invoice_ or _Number_. Labels are always translated into the document language, so it is always a good practice to use labels instead of plain words to take full advantage of translations.
