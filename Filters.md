@@ -13,7 +13,7 @@ Filters manipulate the output of variables. Filters look like this {{ variablena
 <td>precision</td>
 <td>{{ item.quantity | precision }}</td>
 <td>Format a number with two decimals</td>
-</tr><tr>
+</tr><tr valign="top">
 <td>resize</td>
 <td>{{ account.logo_url | resize: '100x100#' }}</td>
 <td>
@@ -24,7 +24,6 @@ Resize the image. See http://markevans.github.com/dragonfly/file.ImageMagick.htm
 '400x'               # resize width, maintain aspect ratio
 'x300'               # resize height, maintain aspect ratio
 '400x300>'           # resize only if the image is larger than this
-'400x300<'           # resize only if the image is smaller than this
 '50x50%'             # resize width and height to 50%
 '400x300^'           # resize width, height to minimum 400,300, maintain aspect ratio
 '2000@'              # resize so max area in pixels is 2000
