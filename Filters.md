@@ -1,12 +1,9 @@
-Filters manipulate the output of variables. Filters look like this <nowiki>{{ variablename | filtername }}. For example:
-
-<pre>{{ document.total | money }}</pre>
-<pre class="output">$100.00</pre>
+Filters manipulate the output of variables. Filters look like this {{ variablename | filtername }}
 
 <table width="100%">
 <tr>
-<th width="30%">Filter</th>
-<th width="30%">Code</th>
+<th width="20%">Filter</th>
+<th width="40%">Code</th>
 <th width="40%">Notes</th>
 </tr><tr>
 <td>money</td>
