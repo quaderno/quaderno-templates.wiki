@@ -1,4 +1,3 @@
-## Labels
 Template labels is the Quaderno way to output common words such as _Invoice_ or _Number_. Labels are always translated into the document language, so it is always a good practice to use labels instead of plain words to take full advantage of translations.
 
 <table width="100%">
