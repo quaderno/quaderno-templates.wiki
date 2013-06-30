@@ -6,6 +6,10 @@ Filters manipulate the output of variables. Filters look like this {{ variablena
 <th width="40%">Code</th>
 <th width="40%">Notes</th>
 </tr><tr>
+<td>country_name</td>
+<td>{{ contact.country | country_name }}</td>
+<td>Show the name of the country in contact's language</td>
+</tr><tr>
 <td>money</td>
 <td>{{ document.total | money }}</td>
 <td>Converts a number into a string based on amount's currency</td>
