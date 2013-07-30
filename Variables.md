@@ -302,11 +302,6 @@ Information about the contact, client or provider.
 <td></td>
 </tr>
 <tr>
-<td>Country name</td>
-<td>{{ contact.country_name }}</td>
-<td></td>
-</tr>
-<tr>
 <td>First line of the secondary street address</td>
 <td>{{ contact.secondary_street_line_1 }}</td>
 <td></td>
