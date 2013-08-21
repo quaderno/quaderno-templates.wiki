@@ -192,6 +192,14 @@ Information about a item within the document
 <td>{{ document_item.discount_rate }}</td>
 <td></td>
 </tr><tr>
+<td>Tax 1 rate</td>
+<td>{{ document_item.tax_1_rate }}</td>
+<td></td>
+</tr><tr>
+<td>Tax 2 rate</td>
+<td>{{ document_item.tax_2_rate }}</td>
+<td></td>
+</tr><tr>
 <td>Subtotal</td>
 <td>{{ document_item.subtotal }}</td>
 <td>Output format: [amount] [currency ISO-code] (e.g. 235.00 USD)</td>
