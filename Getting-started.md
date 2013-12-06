@@ -104,7 +104,7 @@ First of all, remember that a template is an HTML file with some special tags em
 With this, it is time now to turn it into a template using the Quaderno-Template engine. Let's see how!
 
 ## Header
-First things first. That logo it is being used is beautiful, but what if you use this template for another account? And if the logo URL changes? It is always better to refer to the _account.logo_url_ variable, defined in your Quaderno account settings. So let's change it:
+First things first. That logo it is being used is beautiful, but what if you use this template for another account? And if the logo URL changes? It is always better to refer to the *account.logo_url* variable, defined in your Quaderno account settings. So let's change it:
 
 ```html
 {% if account.logo_url != "" %}
@@ -137,7 +137,7 @@ Let's focus on the main body of our invoice: the invoice itself. We will start w
 </td>
 ```
 There are a couple of interesting things here:
-* The _issue_date_ is a date and, as such, its output can be formatted using the _date_ filter (more info in the [Liquid Syntax] (https://github.com/recrea/quaderno-templates/wiki/Liquid-syntax) page).
+* The *issue_date* is a date and, as such, its output can be formatted using the _date_ filter (more info in the [Liquid Syntax] (https://github.com/recrea/quaderno-templates/wiki/Liquid-syntax) page).
 * As we did with the logo, here _PO Number_ is an optional field, so we first check if it exists.
 * Note the use of labels in this snippet of code. These labels are used for immediate translation into other languages, so you should use it as much as possible.
 
