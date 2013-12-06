@@ -6,3 +6,4 @@ Welcome to the quaderno-templates wiki!
 * [Template variables] (https://github.com/recrea/quaderno-templates/wiki/Variables)
 * [Template labels] (https://github.com/recrea/quaderno-templates/wiki/Labels)
 * [Template filters] (https://github.com/recrea/quaderno-templates/wiki/Filters)
+* [Some tips for designers] (https://github.com/recrea/quaderno-templates/wiki/Some-tips-for-designers)
