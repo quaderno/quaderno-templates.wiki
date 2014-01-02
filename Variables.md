@@ -102,6 +102,10 @@ Information about the document.
 <td>{{ document.discount }}</td>
 <td>Output format: [amount] [currency ISO-code] (e.g. 235.00 USD)</td>
 </tr><tr>
+<td>Gross Amount</td>
+<td>{{ document.gross_amount }}</td>
+<td>Subtotal - Discount. Output format: [amount] [currency ISO-code] (e.g. 235.00 USD)</td>
+</tr><tr>
 <td>Taxes</td>
 <td>{{ document.taxes }}</td>
 <td></td>
@@ -203,6 +207,10 @@ Information about a item within the document
 <td>Subtotal</td>
 <td>{{ document_item.subtotal }}</td>
 <td>Output format: [amount] [currency ISO-code] (e.g. 235.00 USD)</td>
+</tr><tr>
+<td>Gross Amount</td>
+<td>{{ document_item.gross_amount }}</td>
+<td>Subtotal - Discount. Output format: [amount] [currency ISO-code] (e.g. 235.00 USD)</td>
 </tr>
 </table>
 
