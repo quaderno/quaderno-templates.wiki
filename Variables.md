@@ -337,5 +337,21 @@ Information about the contact, client or provider.
 <td>Secondary country</td>
 <td>{{ contact.secondary_country }}</td>
 <td></td>
+</tr><tr>
+<td>Phone 1</td>
+<td>{{ contact.phone_1 }}</td>
+<td></td>
+</tr><tr>
+<td>Phone 2</td>
+<td>{{ contact.phone_2 }}</td>
+<td></td>
+</tr><tr>
+<td>E-mail address</td>
+<td>{{ contact.email }}</td>
+<td></td>
+</tr><tr>
+<td>Web address</td>
+<td>{{ contact.web }}</td>
+<td></td>
 </tr>
 </table>
