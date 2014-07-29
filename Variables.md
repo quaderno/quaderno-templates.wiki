@@ -90,6 +90,10 @@ Information about the document.
 <td>{{ document.issue_date }}</td>
 <td>For dates, you can use filters like "date: "%d/%m/%Y". <a href="http://liquid.rubyforge.org/classes/Liquid/StandardFilters.html#M000012" target="_blank">Read more here</a>.</td>
 </tr><tr>
+<td>Subject</td>
+<td>{{ document.subject }}</td>
+<td></td>
+</tr><tr>
 <td><abbr title="Purchase order">PO</abbr> number</td>
 <td>{{ document.po_number }}</td>
 <td></td>
