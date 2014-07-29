@@ -26,6 +26,10 @@ Template labels is the Quaderno way to output common words such as _Invoice_ or 
 <td>{{ labels.issue_date }}</td>
 <td></td>
 </tr><tr>
+<td>Subject</td>
+<td>{{ labels.subject }}</td>
+<td></td>
+</tr><tr>
 <td><abbr title="Purchase order">PO</abbr> Number</td>
 <td>{{ labels.po_number }}</td>
 <td></td>
