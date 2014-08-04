@@ -142,6 +142,10 @@ For dates, you can use filters like "date: "%d/%m/%Y". <a href="http://liquid.ru
 <td>{{ document.notes }}</td>
 <td></td>
 </tr><tr>
+<td>State</td>
+<td>{{ document.state }}</td>
+<td></td>
+</tr><tr>
 <td>Secure ID</td>
 <td>{{ document.secure_id }}</td>
 <td>Identify your document without compromising its real ID</td>
