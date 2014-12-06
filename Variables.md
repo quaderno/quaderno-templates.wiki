@@ -17,6 +17,10 @@ Information about your account.
 <td>{{ account.tax_id }}</td>
 <td></td>
 </tr><tr>
+<td>VAT Number</td>
+<td>{{ account.vat_number }}</td>
+<td></td>
+</tr><tr>
 <td>First line of the street address</td>
 <td>{{ account.street_line_1 }}</td>
 <td></td>
@@ -291,6 +295,10 @@ Information about the contact, client or provider.
 </tr><tr>
 <td>Tax ID</td>
 <td>{{ contact.tax_id }}</td>
+<td></td>
+</tr><tr>
+<td>VAT Number</td>
+<td>{{ contact.vat_number }}</td>
 <td></td>
 </tr><tr>
 <td>Name of the contact person</td>
