@@ -267,7 +267,7 @@ Information about the document payment
 <td>Output format: [amount] [currency ISO-code] (e.g. 235.00 USD)</td>
 </tr><tr>
 <td>Payment method</td>
-<td>{{ payment.payment_method }}</td>
+<td>{{ payment.payment_method_text }}</td>
 <td></td>
 </tr>
 </table>
