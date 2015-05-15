@@ -176,6 +176,10 @@ Document collections are:
 <td>Taxes</td>
 <td>{{ document.taxes }}</td>
 <td>Refer to Document Tax reference.</td>
+</tr><tr>
+<td>Payments</td>
+<td>{{ document.payments }}</td>
+<td>Refer to Payment reference.</td>
 </tr>
 </table>
 
