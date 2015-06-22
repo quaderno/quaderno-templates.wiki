@@ -180,6 +180,10 @@ Document collections are:
 <td>Payments</td>
 <td>{{ document.payments }}</td>
 <td>Refer to Payment reference.</td>
+</tr><tr>
+<td>Tags</td>
+<td>{{ document.tags }}</td>
+<td>Each element is a tag.</td>
 </tr>
 </table>
 
