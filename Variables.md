@@ -182,7 +182,7 @@ Document collections are:
 <td>Refer to Payment reference.</td>
 </tr><tr>
 <td>Tags</td>
-<td>{{ document.tags }}</td>
+<td>{{ document.tag_list }}</td>
 <td>Each element is a tag.</td>
 </tr>
 </table>
