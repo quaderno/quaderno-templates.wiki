@@ -222,11 +222,16 @@ Information about a item within the document
 </tr><tr>
 <td>Subtotal</td>
 <td>{{ document_item.subtotal }}</td>
-<td>Output format: [amount] [currency ISO-code] (e.g. 235.00 USD)</td>
+<td>Quantity * UnitPrice. Output format: [amount] [currency ISO-code] (e.g. 235.00 USD)</td>
 </tr><tr>
 <td>Gross Amount</td>
 <td>{{ document_item.gross_amount }}</td>
 <td>Subtotal - Discount. Output format: [amount] [currency ISO-code] (e.g. 235.00 USD)</td>
+</tr>
+<tr>
+<td>Total Amount</td>
+<td>{{ document_item.total_amount }}</td>
+<td>Subtotal - Discount + TaxAmount. Output format: [amount] [currency ISO-code] (e.g. 235.00 USD)</td>
 </tr>
 </table>
 
