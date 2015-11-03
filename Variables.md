@@ -21,6 +21,10 @@ Information about your account.
 <td>{{ account.vat_number }}</td>
 <td></td>
 </tr><tr>
+<td>Formatted address</td>
+<td>{{ account.formatted_address }}</td>
+<td></td>
+</tr><tr>
 <td>First line of the street address</td>
 <td>{{ account.street_line_1 }}</td>
 <td></td>
@@ -318,6 +322,10 @@ Information about the contact, client or provider.
 <td>{{ contact.contact_name }}</td>
 <td>Only when the contact is a company.</td>
 </tr><tr>
+<td>Formatted address</td>
+<td>{{ contact.formatted_address }}</td>
+<td></td>
+</tr><tr>
 <td>First line of the street address</td>
 <td>{{ contact.street_line_1 }}</td>
 <td></td>
@@ -343,30 +351,6 @@ Information about the contact, client or provider.
 <td></td>
 </tr>
 <tr>
-<td>First line of the secondary street address</td>
-<td>{{ contact.secondary_street_line_1 }}</td>
-<td></td>
-</tr><tr>
-<td>Second line of the secondary street address</td>
-<td>{{ contact.secondary_street_line_2 }}</td>
-<td></td>
-</tr><tr>
-<td>Secondary postal code</td>
-<td>{{ contact.postal_code }}</td>
-<td></td>
-</tr><tr>
-<td>Secondary city</td>
-<td>{{ contact.secondary_city }}</td>
-<td></td>
-</tr><tr>
-<td>Secondary region</td>
-<td>{{ contact.secondary_region }}</td>
-<td></td>
-</tr><tr>
-<td>Secondary country</td>
-<td>{{ contact.secondary_country }}</td>
-<td></td>
-</tr><tr>
 <td>Phone 1</td>
 <td>{{ contact.phone_1 }}</td>
 <td></td>
