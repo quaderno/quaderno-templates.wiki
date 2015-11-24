@@ -7,3 +7,4 @@ Welcome to the quaderno-templates wiki!
 * [Template labels] (https://github.com/recrea/quaderno-templates/wiki/Labels)
 * [Template filters] (https://github.com/recrea/quaderno-templates/wiki/Filters)
 * [Some tips for designers] (https://github.com/recrea/quaderno-templates/wiki/Some-tips-for-designers)
+* [GoCardless variables] (https://github.com/quaderno/quaderno-templates/wiki/GoCardless-variables)
