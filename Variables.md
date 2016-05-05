@@ -50,11 +50,6 @@ Information about your account.
 <td></td>
 </tr>
 <tr>
-<td>Country name</td>
-<td>{{ account.country_name }}</td>
-<td></td>
-</tr>
-<tr>
 <td>Phone 1</td>
 <td>{{ account.phone_1 }}</td>
 <td></td>
