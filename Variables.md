@@ -361,5 +361,9 @@ Information about the contact, client or provider.
 <td>Web address</td>
 <td>{{ contact.web }}</td>
 <td></td>
+</tr><tr>
+<td>EU member</td>
+<td>{{ contact.eu_member? }}</td>
+<td>Return true if the contact is based in the EU</td>
 </tr>
 </table>
