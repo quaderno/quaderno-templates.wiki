@@ -84,6 +84,10 @@ Template labels is the Quaderno way to output common words such as _Invoice_ or 
 <td>{{ labels.notes }}</td>
 <td></td>
 </tr><tr>
+<td>VAT Number</td>
+<td>{{ labels.vat_number }}</td>
+<td></td>
+</tr><tr>
 <td>Tax ID</td>
 <td>{{ labels.tax_id }}</td>
 <td></td>
