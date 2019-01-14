@@ -125,7 +125,7 @@ Now, it is time for the contact information:
   {{contact.country}}
 </p>
 ```
-Easy, isn't it? Remember you can always head to the [Quaderno-Templates Reference] (https://github.com/recrea/quaderno-templates/wiki/Reference) to look for more possible tags.
+Easy, isn't it? Remember you can always head to [Template variables] (https://github.com/quaderno/quaderno-templates/wiki/Variables) reference to look for more possible tags.
 
 ## Core
 Let's focus on the main body of our invoice: the invoice itself. We will start with the document information which is above the items list:
@@ -137,9 +137,9 @@ Let's focus on the main body of our invoice: the invoice itself. We will start w
 </td>
 ```
 There are a couple of interesting things here:
-* The *issue_date* is a date and, as such, its output can be formatted using the _date_ filter (more info in the [Liquid Syntax] (https://github.com/recrea/quaderno-templates/wiki/Liquid-syntax) page).
+* The *issue_date* is a date and, as such, its output can be formatted using the _date_ filter (more info in the [Liquid Syntax] (https://github.com/quaderno/quaderno-templates/wiki/Liquid-syntax) page).
 * As we did with the logo, here _PO Number_ is an optional field, so we first check if it exists.
-* Note the use of labels in this snippet of code. These labels are used for immediate translation into other languages, so you should use it as much as possible.
+* Note the use of labels in this snippet of code. These labels are used for immediate translation into other languages, so you should use it as much as possible. Remember you can always head to [Template labels] (https://github.com/quaderno/quaderno-templates/wiki/Labels) reference to look for more possible labels.
 
 Now, it is time to start with the list items. The code in our skeleton is completely _hardcoded_, there should be a way to code it in a more generic way. Indeed, there is, and thanks to Liquid it is possible in Quaderno-Templates. This is the way it can be coded:
 ```html
@@ -181,7 +181,7 @@ Now, it is time to start with the list items. The code in our skeleton is comple
 ```
 Again, labels are used to ensure correct display in different languages. But the most important point here is how we traverse the list of items there is in the document.
 
-This is done with a _for_ loop. We use _document.items_, which is a collection of objects, and we traverse through each object in the collection. This way, it is possible to print as many rows as items there are in the collection. No more, no less. If you need more information on how to use the _for_ blocks, please refer to the [Liquid syntax] (https://github.com/recrea/quaderno-templates/wiki/Liquid-syntax) page.
+This is done with a _for_ loop. We use _document.items_, which is a collection of objects, and we traverse through each object in the collection. This way, it is possible to print as many rows as items there are in the collection. No more, no less. If you need more information on how to use the _for_ blocks, please refer to the [Liquid syntax] (https://github.com/quaderno/quaderno-templates/wiki/Liquid-syntax) page.
 
 Finally, every invoice needs the last counts with stuff such as total, discount or taxes applied:
 ```html
@@ -229,6 +229,6 @@ Even though our template is now fully working, we could still enhance a couple o
 * And because we all need not only data but also graphics, why don't you take some time to apply CSS? ;)
 
 ## Summing up
-We hope this tutorial made things clearer from you. You can download the full example [here] (https://raw.github.com/recrea/quaderno-templates/master/template.html) (with CSS included).
+We hope this tutorial made things clearer from you. You can download the full example [here] (https://raw.githubusercontent.com/quaderno/quaderno-templates/master/professional.html) (with CSS included).
 
-Remember you have more information on the [Liquid syntax] (https://github.com/recrea/quaderno-templates/wiki/Liquid-syntax) page and in the [Quaderno-Template reference] (https://github.com/recrea/quaderno-templates/wiki/Reference).
+Remember you have more information on the [Liquid syntax] (https://github.com/quaderno/quaderno-templates/wiki/Liquid-syntax) page and in the [Template variables] (https://github.com/quaderno/quaderno-templates/wiki/Variables) reference, [Template labels] (https://github.com/quaderno/quaderno-templates/wiki/Labels) reference and [Template filters] (https://github.com/quaderno/quaderno-templates/wiki/Filters) reference.
