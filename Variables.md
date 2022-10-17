@@ -113,17 +113,41 @@ Information about the document.
 <td>{{ document.gross_amount }}</td>
 <td>Subtotal - Discount. Output format: [amount] [currency ISO-code] (e.g. 235.00 USD)</td>
 </tr><tr>
-<td>Taxes</td>
-<td>{{ document.taxes }}</td>
+<td>Tax Id</td>
+<td>{{ document.tax_id }}</td>
+<td></td>
+</tr><tr>
+<td>Type</td>
+<td>{{ document.type }}</td>
+<td>Invoice, Receipt, Credit, Expense, Estimate, Recurring</td>
+</tr><tr>
+<td>Country</td>
+<td>{{ document.country }}</td>
 <td></td>
 </tr><tr>
 <td>Total</td>
 <td>{{ document.total }}</td>
 <td>Output format: [amount] [currency ISO-code] (e.g. 235.00 USD)</td>
 </tr><tr>
+<td>Amount Paid</td>
+<td>{{ document.amount_paid }}</td>
+<td>Output format: [amount] [currency ISO-code] (e.g. 235.00 USD)</td>
+</tr><tr>
+<td>Amount Due</td>
+<td>{{ document.amount_due }}</td>
+<td>Total - Amount Paid. Output format: [amount] [currency ISO-code] (e.g. 235.00 USD)</td>
+</tr><tr>
 <td>Exchange</td>
 <td>{{ document.exchange }}</td>
 <td>Output format: [amount] [currency ISO-code] (e.g. 235.00 USD)</td>
+</tr><tr>
+<td>Exchange rate</td>
+<td>{{ document.exchange_rate }}</td>
+<td></td>
+</tr><tr>
+<td>Currency</td>
+<td>{{ document.currency }}</td>
+<td></td>
 </tr><tr>
 <td>Payment details</td>
 <td>{{ document.payment_details }}</td>
@@ -152,6 +176,26 @@ For dates, you can use filters like "date: "%d/%m/%Y". <a href="http://liquid.ru
 <td>Secure ID</td>
 <td>{{ document.secure_id }}</td>
 <td>Identify your document without compromising its real ID</td>
+</tr>
+<tr>
+<td>Processor</td>
+<td>{{ document.processor }}</td>
+<td>Integration (from Quaderno's Settings > Integrations) used to import the document</td>
+</tr>
+<tr>
+<td>Processor Id</td>
+<td>{{ document.processor_id }}</td>
+<td>Unique document identifier from the integration (from Quaderno's Settings > Integrations) used to import the document</td>
+</tr>
+<tr>
+<td>Auto?</td>
+<td>{{ document.auto? }}</td>
+<td>Boolean. Checks if the document has been imported using one of the integrations in Quaderno's Settings > Integrations</td>
+</tr>
+<tr>
+<td>Reverse Charged?</td>
+<td>{{ document.reverse_charged? }}</td>
+<td></td>
 </tr>
 </table>
 The document model also has collections. Collections consist of several objects which you can traverse with, for example, a for loop:
