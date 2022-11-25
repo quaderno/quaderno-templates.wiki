@@ -11,15 +11,10 @@ Information about your account.
 </tr><tr>
 <td>Full name</td>
 <td>{{ account.full_name }}</td>
-<td></td>
+<td>Business Name</td>
 </tr>
 <tr>
 <td>Trade Name</td>
-<td>{{ account.business_name }}</td>
-<td></td>
-</tr>
-<tr>
-<td>Business Name</td>
 <td>{{ account.trade_name }}</td>
 <td></td>
 </tr>
