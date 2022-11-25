@@ -12,7 +12,18 @@ Information about your account.
 <td>Full name</td>
 <td>{{ account.full_name }}</td>
 <td></td>
-</tr><tr>
+</tr>
+<tr>
+<td>Trade Name</td>
+<td>{{ account.business_name }}</td>
+<td></td>
+</tr>
+<tr>
+<td>Business Name</td>
+<td>{{ account.trade_name }}</td>
+<td></td>
+</tr>
+<tr>
 <td>Tax ID</td>
 <td>{{ account.tax_id }}</td>
 <td></td>
@@ -54,14 +65,6 @@ Information about your account.
 <td>{{ account.phone_1 }}</td>
 <td></td>
 </tr><tr>
-<td>Phone 2</td>
-<td>{{ account.phone_2 }}</td>
-<td></td>
-</tr><tr>
-<td>Fax</td>
-<td>{{ account.fax }}</td>
-<td></td>
-</tr><tr>
 <td>E-mail address</td>
 <td>{{ account.email }}</td>
 <td></td>
@@ -72,6 +75,11 @@ Information about your account.
 </tr><tr>
 <td>Logo URL</td>
 <td>{{ account.logo_url }}</td>
+<td></td>
+</tr>
+<tr>
+<td>Color Scheme</td>
+<td>{{ account.color_scheme }}</td>
 <td></td>
 </tr>
 </table>
